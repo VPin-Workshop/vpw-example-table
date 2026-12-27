@@ -1,0 +1,14 @@
+{
+  "$type": "collection",
+  "parts": [
+    "sw11o",
+    "sw12o",
+    "sw13o",
+    "sw3a",
+    "sw2a",
+    "sw1a"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}

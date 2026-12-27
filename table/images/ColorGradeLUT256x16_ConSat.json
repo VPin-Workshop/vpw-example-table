@@ -1,0 +1,8 @@
+{
+  "$type": "image",
+  "import_path": "ColorGradeLUT256x16_ConSat.png",
+  "width": 256,
+  "height": 16,
+  "alpha_test": 128.0,
+  "opaque": true
+}

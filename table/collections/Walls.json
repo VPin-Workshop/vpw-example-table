@@ -1,0 +1,19 @@
+{
+  "$type": "collection",
+  "parts": [
+    "plastic4",
+    "plastic3",
+    "plastic2",
+    "plastic1",
+    "plastic5",
+    "Wall5top",
+    "Wall350",
+    "Wall3",
+    "Wall12",
+    "Wall228",
+    "Wall4"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}

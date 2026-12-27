@@ -1,0 +1,33 @@
+name: release
+
+on:
+  push:
+    tags: ["v*"]
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python tools/validate_pack.py
+      - name: Build release zip (.vpz with the FlexDMD folder next to it)
+        run: |
+          name="VPW Example Table ${GITHUB_REF_NAME}"
+          mkdir -p build/release
+          (cd table && zip -r -X "../build/release/$name.vpz" . -x "cache/*")
+          cp -r VPWExampleTableDMD build/release/
+          cp LICENSE LICENSE-ASSETS.txt CREDITS.md build/release/
+          (cd build/release && zip -r -X "../$name.zip" .)
+      - name: Create GitHub release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create "$GITHUB_REF_NAME" build/*.zip \
+            --title "VPW Example Table $GITHUB_REF_NAME" \
+            --notes "Unzip into your Visual Pinball Tables folder and keep VPWExampleTableDMD next to the table file. See CHANGELOG.md for changes. The .vpx is built locally with VPinballX -Convert and attached by the release manager."

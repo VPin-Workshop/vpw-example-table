@@ -1,0 +1,8 @@
+{
+  "$type": "image",
+  "import_path": "vpwinstrcard.png",
+  "width": 698,
+  "height": 390,
+  "alpha_test": 1.0,
+  "opaque": false
+}

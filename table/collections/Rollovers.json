@@ -1,0 +1,14 @@
+{
+  "$type": "collection",
+  "parts": [
+    "LeftInlane",
+    "RightInlane",
+    "sw6",
+    "sw7",
+    "sw8",
+    "sw9"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}

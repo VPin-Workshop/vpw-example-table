@@ -1,0 +1,16 @@
+{
+  "$type": "collection",
+  "parts": [
+    "Wall1",
+    "Wall2",
+    "Wall20",
+    "Wall37",
+    "Ramp18",
+    "Ramp9",
+    "Ramp2",
+    "Wall6"
+  ],
+  "fire_events": true,
+  "stop_single_events": false,
+  "group_elements": false
+}
