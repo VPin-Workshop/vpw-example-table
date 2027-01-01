@@ -1,8 +1,8 @@
 {
   "$type": "image",
-  "import_path": "metal3.jpg",
+  "import_path": "metal3.webp",
   "width": 400,
-  "height": 75,
+  "height": 76,
   "alpha_test": 128.0,
   "opaque": true
 }

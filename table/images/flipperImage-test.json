@@ -1,6 +1,6 @@
 {
   "$type": "image",
-  "import_path": "flipperImage-test.png",
+  "import_path": "flipperImage-test.webp",
   "width": 1024,
   "height": 1024,
   "alpha_test": 1.0,

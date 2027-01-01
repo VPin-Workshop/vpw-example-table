@@ -3,7 +3,7 @@
   "timer_enabled": false,
   "timer_interval": 30,
   "ui_locked": true,
-  "ui_visible": true,
+  "ui_visible": false,
   "legacy_layer": 11,
   "named_layer": "Flashers",
   "part_group": "Flashers",

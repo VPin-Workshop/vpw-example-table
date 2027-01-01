@@ -81,7 +81,7 @@
   "image_backdrop_night_day": false,
   "image_color_grade": "ColorGradeLUT256x16_ConSat",
   "ball_image": "ball_HDR",
-  "ball_spherical_mapping": true,
+  "ball_spherical_mapping": false,
   "ball_image_decal": "Scratches",
   "env_image": "environment_shiny3blur4",
   "image": "PF",
@@ -289,7 +289,7 @@
     0,
     0
   ],
-  "tablelocked": 4,
+  "tablelocked": 6,
   "table_name": "VPW Example Table",
   "author": "VPW",
   "table_version": "1.7",
@@ -299,8 +299,8 @@
   "blurb": "",
   "description": "**Table Description Goes Here**\r\n\r\nAdd other table info here. You can use the markdown formmating here also.\r\n\r\nTest multiball by pressing start when plunger lane is empty",
   "rules": "![VPW ROM Example Table](VPW-ExampleTable)\r\n\r\nYou can add information about the table here including rules, images, links, or whatever. Use magnasave buttons to scroll up and down. Here are some formmating options:\r\n\r\nHeaders:\r\n# H1\r\n## H2\r\n### H3\r\n\r\n*emphasis*\r\n**strong emphasis**\r\n\r\nNormal text\r\n  Indent level 1 (each indent requires two spaces)\r\n    Indent level 2\r\n      Indent level 3\r\n\r\nNormal text\r\n  * Unordered List level 1\r\n    * Unordered List level 2\r\n      * Unordered List level 3\r\n      * Unordered List level 3\r\n  * Unordered List level 1\r\n\r\n\r\nHorizontal Rule\r\n***\r\n___\r\n\r\n\r\nLinks:\r\nThis formatting is based on [imgui_markdown](https://github.com/juliettef/imgui_markdown)\r\n",
-  "date_saved": "Sun Dec 27 04:46:38 2026",
-  "save_rev": 218,
+  "date_saved": "Fri Jan  1 20:12:50 2027",
+  "save_rev": 224,
   "parts": [
     "Flippers",
     "Shadows",

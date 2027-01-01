@@ -1,8 +1,8 @@
 {
   "$type": "image",
-  "import_path": "CustomBlackTip.png",
+  "import_path": "CustomBlackTip.webp",
   "width": 256,
-  "height": 341,
+  "height": 340,
   "alpha_test": 1.0,
   "opaque": false
 }

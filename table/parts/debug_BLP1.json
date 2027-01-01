@@ -1,7 +1,7 @@
 {
   "$type": "primitive",
   "ui_locked": false,
-  "ui_visible": true,
+  "ui_visible": false,
   "legacy_layer": 11,
   "named_layer": "Shot_tester",
   "part_group": "Shot_tester",

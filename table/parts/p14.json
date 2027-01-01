@@ -1,7 +1,7 @@
 {
   "$type": "primitive",
   "ui_locked": true,
-  "ui_visible": true,
+  "ui_visible": false,
   "legacy_layer": 11,
   "named_layer": "Insert_Primitives",
   "part_group": "Insert_Primitives",

@@ -1,8 +1,8 @@
 {
   "$type": "image",
-  "import_path": "PF-shadows-DT3.png",
-  "width": 1073,
-  "height": 1073,
+  "import_path": "PF-shadows-DT3.webp",
+  "width": 1076,
+  "height": 1076,
   "alpha_test": 1.0,
   "opaque": false
 }

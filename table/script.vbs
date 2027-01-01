@@ -2977,6 +2977,8 @@ Const DTRaiseDelay = 40 'time in milliseconds before target drops back to normal
 Const DTBrickVel = 30 'velocity at which the target will brick, set to '0' to disable brick
 Const DTEnableBrick = 0 'Set to 0 to disable bricking, 1 to enable bricking
 Const DTMass = 0.1 'Mass of the Drop Target (between 0 and 1), higher values provide more resistance
+Const DTDropSound = "DropTarget_Down" 'Drop Target Drop sound
+Const DTResetSound = "DropTarget_Up" 'Drop Target reset sound
 
 '******************************************************
 '  DROP TARGETS FUNCTIONS
